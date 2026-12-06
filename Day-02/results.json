@@ -1,0 +1,40 @@
+{
+    "zero_shot_prompt": "\nClassify the customer support ticket into one of these categories:\nBilling, Account Access, Technical Support, Shipping, Refund.\n\nReturn only the category name.\n",
+    "few_shot_prompt": "\nClassify the customer support ticket into one of these categories:\nBilling, Account Access, Technical Support, Shipping, Refund.\n\nExamples:\nTicket: I was charged twice.\nCategory: Billing\n\nTicket: I cannot log in.\nCategory: Account Access\n\nTicket: My application crashes.\nCategory: Technical Support\n\nTicket: My order is delayed.\nCategory: Shipping\n\nTicket: I want my money back.\nCategory: Refund\n\nReturn only the category name.\n",
+    "zero_shot_score": "5/5",
+    "few_shot_score": "5/5",
+    "json_score": "5/5",
+    "json_results": [
+        {
+            "ticket_id": 1,
+            "actual": "Billing",
+            "predicted": "Billing",
+            "valid_json": true
+        },
+        {
+            "ticket_id": 2,
+            "actual": "Account Access",
+            "predicted": "Account Access",
+            "valid_json": true
+        },
+        {
+            "ticket_id": 3,
+            "actual": "Technical Support",
+            "predicted": "Technical Support",
+            "valid_json": true
+        },
+        {
+            "ticket_id": 4,
+            "actual": "Shipping",
+            "predicted": "Shipping",
+            "valid_json": true
+        },
+        {
+            "ticket_id": 5,
+            "actual": "Refund",
+            "predicted": "Refund",
+            "valid_json": true
+        }
+    ],
+    "limitation": "The classifier may misclassify tickets that contain unclear or multiple issues."
+}
